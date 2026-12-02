@@ -15,7 +15,7 @@ Auditoria do projeto em 25/11/2026, com base no enunciado do Trabalho Final de A
 | Interpretar resultados e erros | Concluído | Exemplos qualitativos de falsos positivos/negativos em `resultados/analise_erros_validacao.md`; aplicação aos formulários tratada como exploratória. |
 | Salvar modelo e disponibilizar interface funcional | Concluído com limitação documentada | Pipeline joblib e aplicação desktop funcional. A saída apresenta classe prevista, margem bruta da SVM como escore relativo não calibrado e Jaccard como explicação lexical auxiliar; a margem não é uma probabilidade. |
 | Documentar instalação e reprodução | Concluído | `README.md`, `requirements.txt`, scripts e instruções para baixar novamente a base e regenerar partições/modelo. |
-| Entregar repositório com URL | Parcial | O repositório público `Arielb17/revisao-formularios-am` foi criado; publicar a árvore local e inserir a URL no artigo. |
+| Entregar repositório com URL | Parcial | O repositório público `Arielb17/revisao-formularios-am` contém os arquivos do projeto; falta inserir sua URL no artigo. |
 | Artigo SBC de 8 a 12 páginas | Concluído, sujeito à inserção dos metadados | Projeto Overleaf compila em 10 páginas, sem erros nem avisos. Resumo e abstract foram conferidos abaixo de 10 linhas; inclui tabela de trabalhos relacionados, referências, figuras, ética e declaração de uso de IA. |
 | Informar metadados do autor | Parcial | O autor informou o e-mail institucional; falta confirmar sua inserção no Overleaf e conferir a compilação final. |
 | Demonstrar a aplicação em vídeo de até 5 minutos | Concluído | O autor forneceu o link do vídeo publicado; ele está registrado no README. |
@@ -33,7 +33,7 @@ O projeto aplica os conceitos de análise exploratória de forma compatível com
 ## Ações finais do autor
 
 1. Inserir ou confirmar o e-mail institucional no artigo e compilar a versão final.
-2. Publicar a árvore local no repositório e inserir a URL no artigo.
+2. Inserir a URL do repositório no artigo.
 3. Corrigir ou confirmar a justificativa de `QL-I17 × QL-I18`.
 4. Incluir o link do vídeo na entrega.
 5. Fazer conferência final do PDF e das referências após inserir a URL do repositório.

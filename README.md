@@ -107,7 +107,7 @@ No terminal do PyCharm aberto na raiz do projeto (a pasta que contém requiremen
 **Status:** publicado no YouTube.  
 **Link:** [Assistir à demonstração](https://youtu.be/9UrD6LX5xaw)
 
-O vídeo deve ter até cinco minutos e mostrar a aplicação e os resultados. Publique o MP4 como vídeo não listado no YouTube ou no Google Drive com acesso por link; não inclua o arquivo de vídeo no repositório. Cole o link aqui e também no formulário de entrega. O roteiro está em [docs/roteiro_video_demo.md](docs/roteiro_video_demo.md).
+O vídeo deve ter até cinco minutos e mostrar a aplicação e os resultados. O MP4 fica hospedado externamente e não é incluído no repositório. O link está registrado acima; use-o também no formulário de entrega. O roteiro está em [docs/roteiro_video_demo.md](docs/roteiro_video_demo.md).
 
 ## Artigo no Overleaf
 
