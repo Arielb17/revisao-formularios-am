@@ -1,0 +1,66 @@
+{
+  "comando": "src/avaliar_modelo_final.py",
+  "argumentos": [
+    "src/avaliar_modelo_final.py"
+  ],
+  "executavel_python": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/.venv312/bin/python",
+  "diretorio_execucao": "/workspace/scratch/597c8bf4870e/revisao-formularios-am",
+  "versoes": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "insumos": {
+    "particao": "teste.csv",
+    "sha256_teste": "5ac04601cdaa697dc92c9e35e64ec89583770c2ae5b5349e4585f86d3fdb8867",
+    "sha256_artefato_vencedor": "c2bdaf764ecc6baecb831d44afff8062370732820bcb296a18c1b43343f8901b",
+    "artefato": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/resultados/modelos/pipeline_vencedor_validacao.joblib"
+  },
+  "amostras": {
+    "total": 1000,
+    "rotulos": {
+      "0": 640,
+      "1": 360
+    }
+  },
+  "vencedor": {
+    "modelo": "svm_linear_C_0.5",
+    "parametros": {
+      "C": 0.5,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 20000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    },
+    "criterio_selecao": "maior F1 da classe 1; desempate por AUC-ROC",
+    "sem_aviso_convergencia": true,
+    "avisos_convergencia_na_validacao": []
+  },
+  "metricas_teste": {
+    "acuracia": 0.718,
+    "f1_classe_1": 0.584070796460177,
+    "precisao_classe_1": 0.6226415094339622,
+    "revocacao_classe_1": 0.55,
+    "auc_roc": 0.7628211805555555,
+    "matriz_confusao_labels_0_1": [
+      [
+        520,
+        120
+      ],
+      [
+        162,
+        198
+      ]
+    ]
+  }
+}

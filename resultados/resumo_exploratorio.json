@@ -1,0 +1,72 @@
+{
+  "linhas_brutas": 404289,
+  "tipos": {
+    "id": "int64",
+    "qid1": "int64",
+    "qid2": "int64",
+    "question1": "object",
+    "question2": "object",
+    "is_duplicate": "int64"
+  },
+  "ausentes": {
+    "id": 0,
+    "qid1": 0,
+    "qid2": 0,
+    "question1": 0,
+    "question2": 0,
+    "is_duplicate": 0
+  },
+  "rotulos_brutos": {
+    "0": 255026,
+    "1": 149263
+  },
+  "linhas_invalidas_ou_vazias": 0,
+  "pares_identicos_rotulados_como_diferentes": 322,
+  "linhas_em_pares_com_rotulos_conflitantes": 478,
+  "linhas_excluidas_por_inconsistencia": 782,
+  "pares_repetidos_removidos": 6883,
+  "linhas_elegiveis": 396624,
+  "semente": 42,
+  "grupos_na_amostra": 4837,
+  "maior_grupo_pares": 4,
+  "particoes": {
+    "treino": {
+      "pares": 3000,
+      "rotulos": {
+        "0": 1919,
+        "1": 1081
+      }
+    },
+    "validacao": {
+      "pares": 1000,
+      "rotulos": {
+        "0": 640,
+        "1": 360
+      }
+    },
+    "teste": {
+      "pares": 1000,
+      "rotulos": {
+        "0": 640,
+        "1": 360
+      }
+    }
+  },
+  "exploracao_treino": {
+    "mediana_jaccard_por_classe": {
+      "0": 0.2,
+      "1": 0.3888888888888889
+    },
+    "correlacao_jaccard_rotulo": 0.33223906702730216,
+    "comprimento_em_palavras": {
+      "count": 6000.0,
+      "mean": 11.926333333333334,
+      "std": 6.074816083962094,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 10.0,
+      "75%": 14.0,
+      "max": 63.0
+    }
+  }
+}

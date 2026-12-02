@@ -1,0 +1,284 @@
+{
+  "comando": "src/treinar_modelos.py",
+  "argumentos": [
+    "src/treinar_modelos.py"
+  ],
+  "executavel_python": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/.venv312/bin/python",
+  "diretorio_execucao": "/workspace/scratch/597c8bf4870e/revisao-formularios-am",
+  "versoes": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "semente": 42,
+  "criterio_selecao": "maior F1 da classe 1; desempate por AUC-ROC",
+  "particoes_usadas": [
+    "treino.csv",
+    "validacao.csv"
+  ],
+  "representacao": {
+    "tipo": "tfidf_par_simetrico",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "vocabulario": 11848,
+    "atributos": "|v1-v2|, v1*v2, min_palavras, max_palavras, diferença de palavras, jaccard, cosseno"
+  },
+  "parametros_tfidf": {
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "<class 'numpy.float64'>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": null,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "sha256_csvs": {
+    "treino": "15271a5e0397bbdc0b4e59ee4698690cf9c1ad52f5ea3141898da2baab6655c3",
+    "validacao": "b807951d40e1bc7263516f3ca036cc474e52e3f48fb46c2914e921a6af0747b8"
+  },
+  "candidatos": [
+    {
+      "modelo": "regressao_logistica_C_0.5",
+      "parametros": {
+        "C": 0.5,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sem_aviso_convergencia": true,
+      "elegivel_selecao": true,
+      "avisos_convergencia": [],
+      "metricas_validacao": {
+        "acuracia": 0.677,
+        "f1_classe_1": 0.4864864864864865,
+        "precisao_classe_1": 0.5687732342007435,
+        "revocacao_classe_1": 0.425,
+        "auc_roc": 0.7434418402777777,
+        "matriz_confusao_labels_0_1": [
+          [
+            524,
+            116
+          ],
+          [
+            207,
+            153
+          ]
+        ]
+      }
+    },
+    {
+      "modelo": "regressao_logistica_C_1.0",
+      "parametros": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sem_aviso_convergencia": true,
+      "elegivel_selecao": true,
+      "avisos_convergencia": [],
+      "metricas_validacao": {
+        "acuracia": 0.687,
+        "f1_classe_1": 0.5086342229199372,
+        "precisao_classe_1": 0.5848375451263538,
+        "revocacao_classe_1": 0.45,
+        "auc_roc": 0.7514366319444444,
+        "matriz_confusao_labels_0_1": [
+          [
+            525,
+            115
+          ],
+          [
+            198,
+            162
+          ]
+        ]
+      }
+    },
+    {
+      "modelo": "svm_linear_C_0.5",
+      "parametros": {
+        "C": 0.5,
+        "class_weight": null,
+        "dual": "auto",
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 20000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "sem_aviso_convergencia": true,
+      "elegivel_selecao": true,
+      "avisos_convergencia": [],
+      "metricas_validacao": {
+        "acuracia": 0.688,
+        "f1_classe_1": 0.5555555555555556,
+        "precisao_classe_1": 0.5701754385964912,
+        "revocacao_classe_1": 0.5416666666666666,
+        "auc_roc": 0.7459288194444444,
+        "matriz_confusao_labels_0_1": [
+          [
+            493,
+            147
+          ],
+          [
+            165,
+            195
+          ]
+        ]
+      }
+    },
+    {
+      "modelo": "svm_linear_C_1.0",
+      "parametros": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": "auto",
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 20000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "sem_aviso_convergencia": false,
+      "elegivel_selecao": false,
+      "avisos_convergencia": [
+        "Liblinear failed to converge, increase the number of iterations."
+      ],
+      "metricas_validacao": null
+    },
+    {
+      "modelo": "random_forest_150_arvores",
+      "parametros": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 150,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sem_aviso_convergencia": true,
+      "elegivel_selecao": true,
+      "avisos_convergencia": [],
+      "metricas_validacao": {
+        "acuracia": 0.707,
+        "f1_classe_1": 0.5235772357723577,
+        "precisao_classe_1": 0.6313725490196078,
+        "revocacao_classe_1": 0.44722222222222224,
+        "auc_roc": 0.7774652777777777,
+        "matriz_confusao_labels_0_1": [
+          [
+            546,
+            94
+          ],
+          [
+            199,
+            161
+          ]
+        ]
+      }
+    }
+  ],
+  "vencedor": {
+    "modelo": "svm_linear_C_0.5",
+    "parametros": {
+      "C": 0.5,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 20000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    },
+    "sem_aviso_convergencia": true,
+    "elegivel_selecao": true,
+    "avisos_convergencia": [],
+    "metricas_validacao": {
+      "acuracia": 0.688,
+      "f1_classe_1": 0.5555555555555556,
+      "precisao_classe_1": 0.5701754385964912,
+      "revocacao_classe_1": 0.5416666666666666,
+      "auc_roc": 0.7459288194444444,
+      "matriz_confusao_labels_0_1": [
+        [
+          493,
+          147
+        ],
+        [
+          165,
+          195
+        ]
+      ]
+    }
+  }
+}

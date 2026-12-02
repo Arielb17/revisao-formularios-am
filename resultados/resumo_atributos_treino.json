@@ -1,0 +1,145 @@
+{
+  "fonte": "dados/processados/treino.csv",
+  "particao": "treino",
+  "linhas": 3000,
+  "atributos": [
+    "palavras_question1",
+    "palavras_question2",
+    "diferenca_absoluta_palavras",
+    "intersecao_palavras",
+    "uniao_palavras",
+    "jaccard"
+  ],
+  "estatisticas_descritivas": {
+    "palavras_question1": {
+      "count": 3000.0,
+      "mean": 11.008333,
+      "std": 4.782596,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 10.0,
+      "75%": 13.0,
+      "max": 37.0
+    },
+    "palavras_question2": {
+      "count": 3000.0,
+      "mean": 11.177667,
+      "std": 5.17491,
+      "min": 3.0,
+      "25%": 8.0,
+      "50%": 10.0,
+      "75%": 13.0,
+      "max": 44.0
+    },
+    "diferenca_absoluta_palavras": {
+      "count": 3000.0,
+      "mean": 3.284667,
+      "std": 3.674706,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 4.0,
+      "max": 28.0
+    },
+    "intersecao_palavras": {
+      "count": 3000.0,
+      "mean": 4.803,
+      "std": 3.169154,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 4.0,
+      "75%": 6.0,
+      "max": 26.0
+    },
+    "uniao_palavras": {
+      "count": 3000.0,
+      "mean": 17.383,
+      "std": 8.015801,
+      "min": 4.0,
+      "25%": 12.0,
+      "50%": 15.0,
+      "75%": 21.0,
+      "max": 65.0
+    },
+    "jaccard": {
+      "count": 3000.0,
+      "mean": 0.331703,
+      "std": 0.244291,
+      "min": 0.0,
+      "25%": 0.142857,
+      "50%": 0.272727,
+      "75%": 0.466667,
+      "max": 1.0
+    }
+  },
+  "correlacao_spearman": {
+    "palavras_question1": {
+      "palavras_question1": 1.0,
+      "palavras_question2": 0.528258,
+      "diferenca_absoluta_palavras": 0.263837,
+      "intersecao_palavras": 0.327159,
+      "uniao_palavras": 0.760263,
+      "jaccard": -0.124849,
+      "is_duplicate": -0.128552
+    },
+    "palavras_question2": {
+      "palavras_question1": 0.528258,
+      "palavras_question2": 1.0,
+      "diferenca_absoluta_palavras": 0.280769,
+      "intersecao_palavras": 0.309593,
+      "uniao_palavras": 0.771104,
+      "jaccard": -0.151207,
+      "is_duplicate": -0.130796
+    },
+    "diferenca_absoluta_palavras": {
+      "palavras_question1": 0.263837,
+      "palavras_question2": 0.280769,
+      "diferenca_absoluta_palavras": 1.0,
+      "intersecao_palavras": -0.212671,
+      "uniao_palavras": 0.508728,
+      "jaccard": -0.451194,
+      "is_duplicate": -0.217733
+    },
+    "intersecao_palavras": {
+      "palavras_question1": 0.327159,
+      "palavras_question2": 0.309593,
+      "diferenca_absoluta_palavras": -0.212671,
+      "intersecao_palavras": 1.0,
+      "uniao_palavras": -0.073584,
+      "jaccard": 0.826605,
+      "is_duplicate": 0.267056
+    },
+    "uniao_palavras": {
+      "palavras_question1": 0.760263,
+      "palavras_question2": 0.771104,
+      "diferenca_absoluta_palavras": 0.508728,
+      "intersecao_palavras": -0.073584,
+      "uniao_palavras": 1.0,
+      "jaccard": -0.57367,
+      "is_duplicate": -0.284261
+    },
+    "jaccard": {
+      "palavras_question1": -0.124849,
+      "palavras_question2": -0.151207,
+      "diferenca_absoluta_palavras": -0.451194,
+      "intersecao_palavras": 0.826605,
+      "uniao_palavras": -0.57367,
+      "jaccard": 1.0,
+      "is_duplicate": 0.36204
+    },
+    "is_duplicate": {
+      "palavras_question1": -0.128552,
+      "palavras_question2": -0.130796,
+      "diferenca_absoluta_palavras": -0.217733,
+      "intersecao_palavras": 0.267056,
+      "uniao_palavras": -0.284261,
+      "jaccard": 0.36204,
+      "is_duplicate": 1.0
+    }
+  },
+  "interpretacao": {
+    "escopo": "As correlações descrevem associações monotônicas no treino; não demonstram causalidade nem validade clínica.",
+    "outliers": "Valores extremos foram mantidos. O relatório do treino deve considerar o contexto dos enunciados antes de qualquer remoção."
+  },
+  "sha256_treino": "15271a5e0397bbdc0b4e59ee4698690cf9c1ad52f5ea3141898da2baab6655c3"
+}

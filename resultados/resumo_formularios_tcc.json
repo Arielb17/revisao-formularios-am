@@ -1,0 +1,67 @@
+{
+  "comando": "src/analisar_formularios_tcc.py",
+  "argumentos": [
+    "src/analisar_formularios_tcc.py"
+  ],
+  "executavel_python": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/.venv312/bin/python",
+  "diretorio_execucao": "/workspace/scratch/597c8bf4870e/revisao-formularios-am",
+  "versoes": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "fonte": {
+    "arquivo": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/dados/formularios_tcc/README.md",
+    "sha256": "aee6cbf7b5bb75942473149cb03cd925c6a014bebacd4b201181e4a7654bb1f4",
+    "itens": 37
+  },
+  "modelo": {
+    "artefato": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/resultados/modelos/pipeline_vencedor_validacao.joblib",
+    "sha256": "c2bdaf764ecc6baecb831d44afff8062370732820bcb296a18c1b43343f8901b",
+    "nome": "svm_linear_C_0.5",
+    "margem_nao_calibrada": true,
+    "nao_e_probabilidade": true
+  },
+  "avaliacao_final": {
+    "arquivo": "/workspace/scratch/597c8bf4870e/revisao-formularios-am/resultados/modelos/avaliacao_final_teste.json",
+    "sha256_artefato_verificado": "c2bdaf764ecc6baecb831d44afff8062370732820bcb296a18c1b43343f8901b",
+    "hash_registrado": "c2bdaf764ecc6baecb831d44afff8062370732820bcb296a18c1b43343f8901b"
+  },
+  "pares": {
+    "total": 666,
+    "candidatos_classe_1": 40,
+    "por_grupo": {
+      "entre_instrumentos": 312,
+      "penrisk": 78,
+      "qualipen": 276
+    },
+    "candidatos_por_grupo": {
+      "entre_instrumentos": 1,
+      "penrisk": 1,
+      "qualipen": 38
+    },
+    "por_classe_prevista": {
+      "0": 626,
+      "1": 40
+    }
+  },
+  "interpretacao": "Pares classe 1 são candidatos para revisão humana. O resultado é exploratório, sem confirmação de redundância e sem interpretação clínica.",
+  "revisao_humana": {
+    "data_registro": "2026-11-24",
+    "arquivo_completo": "pares_formularios_todos.csv",
+    "arquivo_candidatos": "pares_candidatos_formularios.csv",
+    "pares_revisados": 42,
+    "candidatos_classe_1_revisados": 40,
+    "pares_classe_0_selecionados_revisados": 2,
+    "distribuicao_rotulos_humanos": {
+      "Não redundantes": 35,
+      "Relacionadas, mas distintas": 5,
+      "Redundância parcial": 2
+    },
+    "protocolo": "Revisão manual por um revisor; inclui todos os 40 pares previstos como classe 1 e dois pares classe 0 escolhidos para inspeção.",
+    "interpretacao": "Resultado descritivo e exploratório, fora do domínio de treino. A seleção dirigida e o número de revisores não permitem estimar precisão, revocação ou validade geral do modelo para os formulários."
+  }
+}

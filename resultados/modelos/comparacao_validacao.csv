@@ -1,0 +1,6 @@
+modelo,sem_aviso_convergencia,elegivel_selecao,avisos_convergencia,acuracia,f1_classe_1,precisao_classe_1,revocacao_classe_1,auc_roc,matriz_confusao_labels_0_1
+regressao_logistica_C_0.5,True,True,,0.677,0.4864864864864865,0.5687732342007435,0.425,0.7434418402777777,"[[524, 116], [207, 153]]"
+regressao_logistica_C_1.0,True,True,,0.687,0.5086342229199372,0.5848375451263538,0.45,0.7514366319444444,"[[525, 115], [198, 162]]"
+svm_linear_C_0.5,True,True,,0.688,0.5555555555555556,0.5701754385964912,0.5416666666666666,0.7459288194444444,"[[493, 147], [165, 195]]"
+svm_linear_C_1.0,False,False,"Liblinear failed to converge, increase the number of iterations.",,,,,,
+random_forest_150_arvores,True,True,,0.707,0.5235772357723577,0.6313725490196078,0.44722222222222224,0.7774652777777777,"[[546, 94], [199, 161]]"
